@@ -1,0 +1,4 @@
+interface:
+  display_name: "经济工作与投资策略指南"
+  short_description: "解读经济工作会议与政策资金流向，输出可核验的宏观策略研究框架"
+  default_prompt: "使用 $economic-work-investment-guide 分析最新经济工作会议与政策资金投向"
